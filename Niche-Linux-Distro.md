@@ -1,0 +1,2 @@
+- Alma Linux
+- Rocky Linux
