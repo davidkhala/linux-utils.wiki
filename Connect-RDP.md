@@ -1,4 +1,6 @@
-- Please use user `root` (or other user with password AuthN) to connect via RDP 
-  - [Desktop GUI] Once login as root, Go to `Settings` -> `Users` -> Section `Authentication and Login`.
+## Setup
+1. Use user `root` (or other user with password AuthN) to connect via RDP 
+2. [Desktop GUI] Once login as root, Go to `Settings` -> `Users` -> Section `Authentication and Login`.
      - Set password for the user
      - Enable the `Automatic Login` for your prefered default login user 
+3. No matter which user you are using, always mannual logout before close RDP session. 
