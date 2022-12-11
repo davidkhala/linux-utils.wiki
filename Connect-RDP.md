@@ -1,2 +1,4 @@
 - Please use user `root` (or other user with password AuthN) to connect via RDP 
-- The default ssh key-pair user like `ubuntu` cannot login to RDP, even though it has password set
+  - [Desktop GUI] Once login as root, Go to `Settings` -> `Users` -> Section `Authentication and Login`.
+     - Set password for the user
+     - Enable the `Automatic Login` for your prefered default login user 
