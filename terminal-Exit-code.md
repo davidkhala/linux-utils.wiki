@@ -9,3 +9,5 @@ https://tldp.org/LDP/abs/html/exitcodes.html
 |128+n |	Fatal error signal "n" |	kill -9 $PPID of script	| $? returns 137 (128 + 9)|
 |130 |	Script terminated by Control-C	| Ctrl-C |	Control-C is fatal error signal 2, (130 = 128 + 2, see above)|
 |255* |	Exit status out of range |	exit -1 |	exit takes only integer args in the range 0 - 255|
+
+[return vs exit](https://www.baeldung.com/linux/return-vs-exit)
